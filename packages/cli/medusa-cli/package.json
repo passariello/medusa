@@ -32,7 +32,7 @@
   "author": "Sebastian Rindom",
   "license": "MIT",
   "devDependencies": {
-    "@mikro-orm/core": "5.9.7",
+    "@mikro-orm/core": "6.6.10",
     "@mikro-orm/knex": "5.9.7",
     "@mikro-orm/migrations": "5.9.7",
     "@mikro-orm/postgresql": "5.9.7",
@@ -72,7 +72,7 @@
     "yargs": "^15.3.1"
   },
   "peerDependencies": {
-    "@mikro-orm/core": "5.9.7",
+    "@mikro-orm/core": "6.6.10",
     "@mikro-orm/knex": "5.9.7",
     "@mikro-orm/migrations": "5.9.7",
     "@mikro-orm/postgresql": "5.9.7",
